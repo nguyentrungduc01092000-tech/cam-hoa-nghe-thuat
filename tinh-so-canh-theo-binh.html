@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tính số cành hoa theo bình và mùa hoa | Cắm hoa nghệ thuật tại nhà</title>
+<meta name="description" content="Nhập đường kính miệng bình, chiều cao bình, kiểu cắm, cỡ bông và mùa hoa để ước lượng số cành chính, cành phụ và chiều dài cành cần mua.">
+<link rel="canonical" href="https://sequin.click/tinh-so-canh-theo-binh.html">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1934454305970765" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="/"><svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true"><g fill="#ffffff"><ellipse cx="32" cy="18" rx="6" ry="10"/><ellipse cx="32" cy="18" rx="6" ry="10" transform="rotate(72 32 32)"/><ellipse cx="32" cy="18" rx="6" ry="10" transform="rotate(144 32 32)"/><ellipse cx="32" cy="18" rx="6" ry="10" transform="rotate(216 32 32)"/><ellipse cx="32" cy="18" rx="6" ry="10" transform="rotate(288 32 32)"/></g><circle cx="32" cy="32" r="5" fill="#fce4ec"/></svg>Cắm hoa nghệ thuật tại nhà</a><p class="tagline">Chọn cành ở chợ, cắm theo chỗ đặt, giữ hoa tươi cả tuần.</p></div></header>
+<nav class="main" aria-label="Điều hướng chính"><ul>
+<li><a href="/">Trang chủ</a></li>
+<li><a href="/cam-hoa-tai-nha/">Cắm hoa tại nhà</a></li>
+<li><a href="/hoa-theo-mua-dip-le/">Hoa theo mùa và dịp lễ</a></li>
+<li><a href="/phong-cach-cam-hoa/">Phong cách cắm hoa</a></li>
+<li><a href="/hoa-theo-khong-gian-trong-nha/">Hoa theo không gian trong nhà</a></li>
+<li><a href="/tinh-so-canh-theo-binh.html">Tính số cành</a></li>
+<li><a href="/gioi-thieu.html">Giới thiệu</a></li>
+<li><a href="/lien-he.html">Liên hệ</a></li>
+</ul></nav>
+<main>
+<p class="breadcrumb"><a href="/">Trang chủ</a> › Tính số cành</p>
+<h1>Tính số cành hoa theo bình và mùa hoa</h1>
+<p>Tác giả: <a href="/tac-gia/">Nguyễn Trung Đức</a></p>
+<p class="meta">Cập nhật: 30/12/2026</p>
+<p>Mua thiếu cành thì bình thưa và lộ miệng bình, mua thừa thì cành chen nhau, bông không có khoảng trống để nở. Số cành cần mua phụ thuộc trước hết vào đường kính miệng bình: miệng rộng gấp đôi thì diện tích cần phủ lớn gấp khoảng bốn lần, nên số cành tăng nhanh hơn nhiều người nghĩ. Đo miệng bình bằng thước, nhập các thông số dưới đây, kết quả cho biết khoảng số cành chính, số cành phụ hoặc lá đệm, và chiều dài cành cao nhất nên chọn khi mua.</p>
+<h2>Nhập thông số bình hoa của bạn</h2>
+<p><label>Đường kính miệng bình (cm): <input id="d" type="number" min="4" max="30" step="0.5" value="12"></label></p>
+<p><label>Chiều cao bình (cm): <input id="h" type="number" min="5" max="60" step="1" value="20"></label></p>
+<p><label>Kiểu cắm:
+<select id="style">
+<option value="tron">Tròn (nhìn mọi phía)</option>
+<option value="tamgiac">Tam giác (nhìn mặt trước)</option>
+<option value="bannguyet">Bán nguyệt</option>
+<option value="chul">Chữ L</option>
+<option value="toigian">Tối giản (ít cành, nhiều khoảng trống)</option>
+<option value="ikebana">Ikebana (ba cành chính)</option>
+</select></label></p>
+<p><label>Độ đầy mong muốn:
+<select id="dens">
+<option value="0.75">Thưa, thoáng</option>
+<option value="1" selected>Vừa</option>
+<option value="1.3">Dày, đầy miệng bình</option>
+</select></label></p>
+<p><label>Cỡ bông của loài hoa định mua:
+<select id="size">
+<option value="1.3">Bông nhỏ (cúc họa mi, thạch thảo, hoa bi)</option>
+<option value="1" selected>Bông vừa (hồng, cúc, lay ơn)</option>
+<option value="0.65">Bông lớn (sen, hướng dương, mẫu đơn)</option>
+</select></label></p>
+<p><label>Mùa hoa:
+<select id="season">
+<option value="xuan">Xuân</option>
+<option value="ha">Hạ</option>
+<option value="thu">Thu</option>
+<option value="dong">Đông</option>
+</select></label></p>
+<p><button type="button" id="calc">Tính số cành</button></p>
+<div id="result" aria-live="polite">
+<p>Ví dụ tính sẵn: bình miệng 12 cm, cao 20 cm, cắm kiểu tròn, độ đầy vừa, bông vừa cần khoảng <strong>20 cành chính</strong> và <strong>10 cành phụ hoặc lá đệm</strong>; cành cao nhất dài khoảng 24–30 cm. Mùa xuân, hoa vào vụ ở nhiều nơi gồm đào, mai, ban và mận; vẫn nên hỏi người bán loài nào đang rộ ở địa phương bạn.</p>
+</div>
+<h2>Cách tính và giới hạn của kết quả</h2>
+<p>Số cành chính ước lượng theo diện tích miệng bình: lấy bình phương của bán kính miệng bình nhân với hệ số phủ 0,55, rồi điều chỉnh theo kiểu cắm (tam giác nhân 0,85; bán nguyệt nhân 0,8; chữ L nhân 0,7; tối giản nhân 0,35 và tối đa 7 cành), độ đầy và cỡ bông. Riêng Ikebana luôn giữ ba cành chính, cành phụ thêm theo số lẻ tùy đường kính bình nông. Cành phụ và lá đệm ước lượng bằng khoảng một nửa số cành chính ở các kiểu cắm đầy, ít hơn ở kiểu tối giản.</p>
+<p>Chiều dài cành cao nhất lấy theo tỉ lệ thường dùng trong cắm hoa: kiểu tam giác, bán nguyệt, chữ L và tối giản khoảng 1,5–2 lần chiều cao bình; kiểu tròn thấp hơn, khoảng 1,2–1,5 lần chiều cao bình để giữ dáng đầy đều; Ikebana khoảng 1,5 lần tổng chiều cao cộng đường kính bình. Đây là ước lượng thực hành để đi chợ mua hoa, không phải chuẩn bắt buộc: cành có nhiều nhánh phụ, bông nở to hơn dự kiến hoặc bình có cổ hẹp đều làm số cành thực tế lệch đi vài cành. Mua dư một đến hai cành dự phòng vẫn là cách an toàn cho cành gãy hoặc bông hỏng.</p>
+<h2>Bảng tra nhanh số cành chính theo miệng bình</h2>
+<p>Bảng dưới đây áp dụng cho độ đầy vừa và bông cỡ vừa. Bông nhỏ nhân thêm khoảng 1,3; bông lớn nhân khoảng 0,65; cắm thưa nhân 0,75; cắm dày nhân 1,3.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Miệng bình (cm)</th><th>Tròn</th><th>Tam giác</th><th>Bán nguyệt</th><th>Chữ L</th><th>Tối giản</th></tr></thead>
+<tbody>
+<tr><td>6</td><td>5</td><td>4</td><td>4</td><td>3</td><td>3</td></tr>
+<tr><td>8</td><td>9</td><td>7</td><td>7</td><td>6</td><td>3</td></tr>
+<tr><td>10</td><td>14</td><td>12</td><td>11</td><td>10</td><td>5</td></tr>
+<tr><td>12</td><td>20</td><td>17</td><td>16</td><td>14</td><td>7</td></tr>
+<tr><td>15</td><td>31</td><td>26</td><td>25</td><td>22</td><td>7</td></tr>
+<tr><td>18</td><td>45</td><td>38</td><td>36</td><td>31</td><td>7</td></tr>
+<tr><td>20</td><td>55</td><td>47</td><td>44</td><td>39</td><td>7</td></tr>
+</tbody></table></div>
+<h2>Hoa theo mùa để chọn loài trước khi tính cành</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Mùa</th><th>Loài thường vào vụ</th><th>Lưu ý khi mua</th></tr></thead>
+<tbody>
+<tr><td>Xuân</td><td>Đào, mai, ban, mận</td><td>Cành đào và mai mua theo dáng cành, số cành tính theo miệng bình chỉ là mốc phụ</td></tr>
+<tr><td>Hạ</td><td>Loa kèn, phượng, sen, hướng dương</td><td>Sen và hướng dương là bông lớn, chọn cỡ bông lớn khi tính để tránh mua thừa</td></tr>
+<tr><td>Thu</td><td>Hoa sữa, tam giác mạch, cúc họa mi</td><td>Cúc họa mi bông nhỏ, cần nhiều cành hơn để phủ miệng bình</td></tr>
+<tr><td>Đông</td><td>Dã quỳ, cải trắng, mai anh đào</td><td>Mùa rộ lệch nhau theo vùng, hỏi người bán hoa nào đang vào vụ tại địa phương</td></tr>
+</tbody></table></div>
+<p>Chi tiết từng mùa và ba câu hỏi nên hỏi người bán nằm trong bài <a href="/hoa-theo-mua-o-viet-nam.html">Hoa theo mùa ở Việt Nam</a>. Cách chọn kiểu cắm theo chỗ đặt được trình bày trong bài <a href="/chon-kieu-cam-hoa-theo-cho-dat.html">Chọn kiểu cắm hoa theo chỗ đặt</a>, còn tỉ lệ ba cành Ikebana nằm trong bài <a href="/ikebana-co-ban.html">Ikebana cơ bản cho người mới</a>. Khi cắm cho tiệc, tính riêng từng bình rồi cộng lại theo hướng dẫn trong bài <a href="/hoa-cho-tiec-tai-nha.html">Hoa cho tiệc tại nhà</a>. Phiếu ghi số cành để mang theo khi đi chợ có trong <a href="/mau-in.html">mẫu in được</a>.</p>
+<h2>Nguồn tham khảo</h2>
+<ol class="sources">
+<li>Streetsville Horticultural Society, "Flower Show Handbook" — dùng cho tỉ lệ cành cao nhất dài 1,5–2 lần chiều cao bình, kiểu tam giác, chữ L, bán nguyệt và tròn, số hoa lẻ và khoảng trống riêng cho mỗi bông: <a href="https://www.streetsvillehort.ca/wp-content/uploads/bsk-pdf-manager/2013_SHS_FLOWERSHOW_HANDBOOK_Revised.PDF_169.pdf" target="_blank" rel="noopener">https://www.streetsvillehort.ca/wp-content/uploads/bsk-pdf-manager/2013_SHS_FLOWERSHOW_HANDBOOK_Revised.PDF_169.pdf</a></li>
+<li>The Japanese Way, "Basic Principles of Ikebana: Rules and Stem Calculator" — dùng cho tỉ lệ ba cành chính của Ikebana và cành phụ thêm theo số lẻ: <a href="https://thejapaneseway.com/basic-principles-of-ikebana/" target="_blank" rel="noopener">https://thejapaneseway.com/basic-principles-of-ikebana/</a></li>
+</ol>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Cắm hoa nghệ thuật tại nhà</strong></p><p><a href="/gioi-thieu.html">Giới thiệu</a> · <a href="/lien-he.html">Liên hệ</a> · <a href="/chinh-sach-quyen-rieng-tu.html">Chính sách quyền riêng tư</a> · <a href="/mau-in.html">Mẫu in được</a> · <a href="/tac-gia/">Tác giả</a> · <a href="/tinh-so-canh-theo-binh.html">Tính số cành</a></p><p>Nội dung trên website chỉ mang tính tham khảo về trang trí và chăm sóc hoa tại nhà, không thay thế tư vấn của chuyên gia về thờ cúng hay phong thủy theo từng gia đình, vùng miền.</p></div></footer>
+<script>
+(function(){
+var seasons={xuan:'đào, mai, ban và mận',ha:'loa kèn, phượng, sen và hướng dương',thu:'hoa sữa, tam giác mạch và cúc họa mi',dong:'dã quỳ, cải trắng và mai anh đào'};
+var factors={tron:1,tamgiac:0.85,bannguyet:0.8,chul:0.7,toigian:0.35};
+var names={tron:'kiểu tròn',tamgiac:'kiểu tam giác',bannguyet:'kiểu bán nguyệt',chul:'kiểu chữ L',toigian:'kiểu tối giản',ikebana:'Ikebana'};
+function calc(){
+var d=parseFloat(document.getElementById('d').value);
+var h=parseFloat(document.getElementById('h').value);
+var style=document.getElementById('style').value;
+var dens=parseFloat(document.getElementById('dens').value);
+var size=parseFloat(document.getElementById('size').value);
+var season=document.getElementById('season').value;
+var out=document.getElementById('result');
+if(!(d>=4&&d<=30)||!(h>=5&&h<=60)){out.innerHTML='<p>Hãy nhập đường kính miệng bình từ 4 đến 30 cm và chiều cao bình từ 5 đến 60 cm.</p>';return;}
+var main,sub,lo,hi;
+if(style==='ikebana'){
+main=3; sub=d<12?0:(d<20?2:4);
+lo=Math.round(1.5*(h+d)*0.9); hi=Math.round(1.5*(h+d));
+}else{
+main=Math.max(3,Math.round(Math.pow(d/2,2)*0.55*factors[style]*dens*size));
+if(style==='toigian'){main=Math.min(7,main); sub=Math.max(1,Math.round(main/3));}
+else{sub=Math.round(main*0.5);}
+if(style==='tron'){lo=Math.round(1.2*h);hi=Math.round(1.5*h);}
+else{lo=Math.round(1.5*h);hi=Math.round(2*h);}
+}
+out.innerHTML='<p>Bình miệng '+d+' cm, cao '+h+' cm, cắm '+names[style]+' cần khoảng <strong>'+main+' cành chính</strong> và <strong>'+sub+' cành phụ hoặc lá đệm</strong>. Cành cao nhất nên dài khoảng '+lo+'–'+hi+' cm. Hoa vào vụ mùa này thường gồm '+seasons[season]+'; hỏi người bán loài nào đang rộ ở địa phương bạn và mua dư một đến hai cành dự phòng.</p>';
+}
+document.getElementById('calc').addEventListener('click',calc);
+})();
+</script>
+</body>
+</html>
