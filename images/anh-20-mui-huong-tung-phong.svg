@@ -4,14 +4,12 @@
   <rect x="0" y="0" width="800" height="520" fill="#faf7f2"/>
   <text x="400" y="34" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#3d2c1e">Mùi hương hoa nên dùng cho từng phòng</text>
   <text x="400" y="58" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#6b5a49">Mức mùi tăng dần từ xanh lá sang đỏ</text>
-  <!-- Legend -->
   <g font-family="sans-serif" font-size="14" fill="#3d2c1e">
     <circle cx="150" cy="84" r="8" fill="#7da65c"/><text x="164" y="89">Nhẹ / không mùi</text>
     <circle cx="330" cy="84" r="8" fill="#e0b13c"/><text x="344" y="89">Vừa</text>
     <circle cx="430" cy="84" r="8" fill="#d97b29"/><text x="444" y="89">Nồng</text>
     <circle cx="530" cy="84" r="8" fill="#b3402e"/><text x="544" y="89">Rất nồng</text>
   </g>
-  <!-- Rooms -->
   <g font-family="sans-serif" font-size="16" fill="#3d2c1e">
     <rect x="40" y="110" width="220" height="150" fill="#fdf0e8" stroke="#b3402e" stroke-width="2"/>
     <text x="150" y="150" text-anchor="middle" font-weight="bold">Lối vào</text>
